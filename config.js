@@ -75,6 +75,7 @@ const agentDirectory = [
   { name: "Damian Gatling", team: "Jaton's Team", mode: "kinetic" },
   { name: "David Gonzales", team: "Jaton's Team", mode: "kinetic" },
   { name: "Anna Garza", team: "Jaton's Team", mode: "kinetic" },
+  { name: "Theresa Tann", team: "Jaton's Team", mode: "kinetic" },
 
   // --- KINETIC: ADMIN TEAM ---
   { name: "Tyler Garrett", team: "Admin", mode: "kinetic" },
@@ -93,3 +94,4 @@ const agentDirectory = [
   { name: "Johan Palacios Galeana", team: "VZ IL Team", mode: "vz" },
   { name: "Jolette Cadena", team: "VZ IL Team", mode: "vz" },
 ];
+
